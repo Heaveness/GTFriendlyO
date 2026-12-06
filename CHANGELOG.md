@@ -1,6 +1,138 @@
 # Changelog
 
-## v2.6.1 - Latest
+## v2.6.2 - Latest
+
+### Personal Note:
+
+* It's generally fine to update any mods. Regular bug fixes and QoL improvements are always welcome, but be cautious when updating mods with large changes.
+
+* Check "Description" on main page for keybind configs instructions under "Important" section. And wiki for keybinds on specific weapons.
+
+* With this update, GTFriendlyO should be feature complete (hopefully). Any future updates will be balance tweaks, general fixes, and/or emergency patches.
+
+### General Updates:
+* Added `ToolBugFix` mod by Dinorush
+* Updated `ExtraToolCustomization` mod
+* Updated `SpreadStartingAmmo` mod
+* Updated `ExtraSyringeCustomization` mod
+* Updated `DoorEnemyFixUpdated` mod
+* Updated `EnemyAnimationFix` mod
+* Updated `EEC_H` mod
+* Updated `NoInterruptions` mod
+* Updated `AmorLib` mod
+* Updated `OptionalNetworkAPI` mod
+> Dev Note: A lot of these mod updates bring fixes that would be nice for this rundown. Feel free to check their changelogs.
+
+### Class Improvements + Tweaks:
+* Updated `GTFuckingXP` mod
+* New attributes are now modifiable with recent update
+* Fixed Level Text Color being too dark to read
+* Changed `Damage except Specialized Guns` to `Unspecialized Gun/Melee Damage`
+* Marine:
+    * Added `Melee Backstab` damage penalty of `-50%`
+> Dev Note: This class has gotten a lot of buffs recently, so it's only fair it receives another debuff to its melee.
+* Covert Op:
+    * Removed accidental damage bonus to `Rifle` weapon types
+    * Fixed the wrong melee/projectile armor values:
+        * It was `-60%` by accident, when it should have been `-50%`
+    * Decreased Sniper/DMR & Melee Damage bonus from `+60%` to `+50%`
+    * Decreased Movement Speed bonus from `+20%` to `+15%`
+    * Added `Melee/Gun Backstab` damage bonus of `+20%`
+    * Added `Aggro Chance` bonus of `-50%`
+> Dev Note: Converted a small amount of the base damage to backstab, as well as lowering the chance of being targeted by enemies. This should encourage more unique positioning, flanking, and stealth approaches.
+*  Shock Trooper:
+    * Added `Innate Aggro` penalty of `+3.0`
+> Dev Note: I can finally let tank roles carry more aggro! It's considered a penalty because you'll be targeted more often than others. The difference between Aggro Chance and Innate Aggro is the former being a multiplier while the latter is a flat increase.
+* Paramedic:
+    * Fixed formatting on selection and in-game description regarding Double Jump
+    * Changed `+100% Infection Res.` to `Infection Immunity`
+        * Nothing has changed. There shouldn't be any modifiers/boosters that decreases this value anyways
+    * Added `Innate Aggro` bonus of `-2.0`
+> Dev Note: Lower flat aggro will encourage players to run into combat to revive a teammate. Keep in mind that this "stacks" with other classes that have aggro changes. However, this does NOT prevent enemies from targetting you. There are still multiple other factors in play. This just makes you less likely to be targetted.
+* Quartermaster:
+    * Decreased Initial Gun Ammo bonus from `+25%` to `+20%`
+    * Increased Unspecialized Gun Damage penalty from `-30%` to `-40%`
+    * Added `Gun Stagger` multiplier bonus of `+30%`
+> Dev Note: Added higher chance to stun a target when holding the trigger when using its intended guns. As a result, other guns receive less benefits from it.
+* Abhuman:
+    * Added `Melee Stagger` bonus of `+50%`
+    * Added `Aggro Chance` penalty of `+50%`
+> Dev Note: Has a higher chance of drawing aggro because they are a "bigger" target than others. While Abhuman is a tank, I want its aggro generation to be more distinct from the Shock Trooper's.
+
+### Weapon/Tool Tweaks:
+* Updated `ExtraWeaponCustomization` mod
+* Slug Shotgun:
+    * Increased Precision Multiplier from `1.6x` to `1.7x`
+* Pump Action Shotgun:
+    * Increased Direct Damage from `5.4` to `5.6`
+* Hemorrhage Shotgun:
+    * Decreased Direct Damage from `0.8` to `0.7`
+    * Increased Pellet Count from `11` to `12`
+* Reserve MP1: *Slight Rework*
+    * Increased Shot Delay from `0.058s` to `0.122s`
+    * Added `Accelerate` property
+        * Similar to the Reserve HMG
+        * Requires buildup to significantly increase fire rate
+    * Added `Recoil` property
+        * Decreased Recoil by `20%`
+> Dev Note: Keep consistency between the HMG/MP1 v.s. the LMG/MP2. If I calculated this correctly, when reaching max acceleration it should be faster than the original fire rate.
+* Heavy SMG:
+    * Improved trait description
+    * Increased Direct Damage from `6.0` to `8.0`
+    * Increased Shot Delay from `0.2s` to `0.4s`
+> Dev Note: Give an incentive to use this gun over the other semi-auto options.
+* Medic Gun:
+    * Increased Projectile Speed from `75` to `100`
+    * Added the ability to stop bleeding effect on players:
+        * Mode 1 will cleanse during each healing tick over the duration, other two modes will not
+* Healing Turret:
+    * Decreased Glow Intensity of DoT & AoE heal by `40%`
+    * Added the ability to stop bleeding effect on players:
+        * It will **ONLY** cleanse on the initial heal AoE, **NOT** the healing regen duration after it
+> Dev Note: I didn't know this feature was in EWC for the longest time until now. Both of these heals should stop the bleeding debuff from EEC_H. Both have different ways to cleanse it. This is to give a better identity from each other without stepping on each other's boundaries.
+
+### Syringe Tweaks:
+* Virus Bomb:
+    * Decreased Infection penalty from `25%` to `15%`
+* Virus Nuke:
+    * Decreased Infection penalty from `50%` to `40%`
+> Dev Note: This change is to account for the infection penalty when downed. So the player isn't punished more than advertised. Since both syringes will guarantee that a player to go down when used.
+
+### Melee Tweaks:
+* Added `donan3967_melee_pack` mod by donan3967
+* Rearranged placement for consistency sake
+* Santonian Slugger:
+    * Changed `Head` gear part
+* Bataldo Blacksmith:
+    * Changed `Pommel` gear part
+* Mastaba Punisher:
+    * Added `Head` gear part
+    * Changed `Handle` gear part
+    * Added `Pommel` gear part
+* Mak'Tar Grabthar:
+    * Changed `Head` gear part
+    * Changed `Handle` gear part
+    * Changed `Neck` gear part
+    * Changed `Pommel` gear part
+* Santonian Mallet:
+    * Changed `Head` gear part
+    * Changed `Neck` gear part
+    * Changed `Pommel` gear part
+* Wox Cave-In:
+    * Changed `Head` gear part
+    * Changed `Handle` gear part
+    * Changed `Neck` gear part
+    * Changed `Pommel` gear part
+> Dev Note: Suspend their disbelief when an axe is categorized as a "bat" or a pickaxe as a "sledgehammer." They are merely melee types and the rest is just cosmetic.
+
+### Miscellaneous Fixes:
+* README.md:
+    * Fixed typos and mistakes in certain sections
+    * Improved wording in the class section to reflect the new additions
+
+---
+
+### v2.6.1
 
 ### Personal Note:
 

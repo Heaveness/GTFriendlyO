@@ -32,12 +32,12 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 * Increased base Health: `25.0 -> 60.0`
 * Increased base Regen Cap: `20% -> 30%`
 * Increased Regen Delay after Damage: `5.0s -> 10.0s`
-* Increased Regen Delay: `1.0s -> 5.0s` 
-* Increased Regen per Second: `0.2 -> 1.0`
+* Increased Delay Between Regen Ticks: `1.0s -> 5.0s` 
+* Increased HP Regen per Second: `0.2 -> 1.0`
 * Increased Friendly Fire Damage: `50% -> 80%`
 * Increased Fall Damage Min/Max Height: `4.0m/20.0m -> 6.0m/30.0m`
 * Increased Fall Min/Max Damage: `2.0/15.0 -> 10.0/40.0`
-* Increased base Walk/Sprint/Crouch/Ladder Spd. and Footstep Length by `0.5-1.0`
+* Increased base Walk/Sprint/Crouch/Ladder Spd. and Footstep Length by `0.5-1.0m/s`
 * Increased Slide Distance: `1.0m -> 4.0m` 
 * Reworked Stamina Cost across the board. Overall, higher cost in combat but faster regen out of combat.
 * Different starting ammo and cap based on class system.
@@ -65,9 +65,9 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 | Demolitionist 	| Damage 	| Combat 	| Crowd control AoE; big explosions; explosive resistance             | Poor tech skills (terminal, hacking, sentries)                                |
 | Shock Trooper 	| Tank 		| Combat 	| High armor; strong base HP; fast regen speed                        | Bioscans take longer to finish, slow movement speed                           |
 | Paramedic 		| Support 	| Support 	| Infection immune; high revive speed & health; fast regen delay      | No offensive benefits; low max gun ammo capacity                              |
-| Quartermaster 	| Tank 		| Support 	| High ammo efficiency; strong starting ammo; high HP regen cap       | Very slow movement speed; low damage (except with MGs)                        |
+| Quartermaster 	| Support/Tank 		| Support 	| High ammo efficiency; strong starting ammo; high HP regen cap       | Very slow movement speed; low damage (except with MGs)                        |
 | Specialist 	    | Support 	| Support 	| Effective & efficient with all tools and items                      | Low max gun ammo capacity; no offensive benefits                              |
-| Field Technician 	| Damage 	| Support 	| Stronger & faster sentries; fast terminal & hacking skills          | Low base damage (melee & ranged); low starting ammo                           |
+| Field Technician 	| Support/Damage 	| Support 	| Stronger & faster sentries; fast terminal & hacking skills          | Low base damage (melee & ranged); low starting ammo                           |
 | Prisoner 			| Neutral 	| B-Company | No major strengths; closer to vanilla experience with a few exceptions | No major weaknesses; closer to vanilla experience with a few exceptions    |
 | HEL Diver 		| Damage 	| B-Company | Strong HEL gun damage; fast terminal & hacking;                     | High friendly fire damage; fragile; low base HP & regen cap                   |
 | Abhuman 			| Tank 		| B-Company | Very high base HP; strong melee damage; extended hitbox/range       | Poor with terminals & sentries; low starting ammo; reduced movement           |
@@ -77,7 +77,7 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 ### Weapons:
 
 - All of the Main and Special weapons have either been overhauled, reworked or tweaked.
-- Main and Special Weapons can be equipped on both weapon slots.
+- Main and Special Weapons can be equipped on both weapon slots. But duplicate guns on both slots are not allowed.
 - Muzzle flash has been mostly removed or significantly reduced(my friends and I are photosensitive).
 - Significant changes were made to create synergies between the weapons and classes.
 - Promotes more diverse team compositions with unique build synergies.
@@ -203,7 +203,7 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 | Healing Turret | Short	| Large AoE Heal, 360 degree detection radius, tagging rounds       | Instant Heal AoE, Heal-Over-Time, & Armor Buff    | No Damage, long deployment, & delay between shots |
 | Search & Rescue| Long 	| Switch between 2 mods(Glowstick & Fog Repeller)   | Great utility tool, procs booster effects       	| No Damage, Low Ammo, takes up a tool slot        	|
 | C-Foam Snare Tool| Short	| Tripwire foam mines, C-foam payload, wide arc     | High C-Foam payload count, No friendly fire      	| No Damage, terrain & placement dependent       	|
-| Flamethrower   | Medium	| Large flames and explosive kills that apply DoTs  | Solid DoT Damage, Stagger, and crowd control     	| Low Direct Damage, & long time to kill          	|
+| Exterminatus Flamer   | Medium	| Large flames and explosive kills that apply DoTs  | Solid DoT Damage, Stagger, and crowd control     	| Low Direct Damage, & long time to kill          	|
 | RYN0 Annihilator| Long	| Very long shot delay(30s), explosion rounds       | Large Radius, very high AoE damage             	| Extremely low ammo, & very easy friendly fire  	|
 
 ### Enemies:
