@@ -374,7 +374,7 @@
         "EnableMineFX": false,
         "GlowColor": "#3a9fbf",
         "GlowRange": 13.5,
-        "GlowIntensity": 0.5,
+        "GlowIntensity": 0.3,
         "GlowDuration": 21.1,
         "GlowFadeDuration": 0.75
       },
@@ -398,7 +398,7 @@
         "ApplyAttackCooldown": false,
         "HitmarkerCooldown": 10.0,
         "GlowColor": "#3a9fbf",
-        "GlowIntensity": 0.5,
+        "GlowIntensity": 0.3,
         "GlowRange": 1.5,
         "Trigger": "HitPlayer",
         "BatchStacks": false
@@ -417,6 +417,7 @@
         "HealthChangeRel": 0.101,
         "CapRel": 1.0,
         "CancelRegen": false,
+        "StopBleed": true,
         "ApplyToTarget": true,
         "Trigger": "Explo HitPlayer"
       },
@@ -425,6 +426,7 @@
         "HealthChangeRel": 0.010,
         "CapRel": 1.0,
         "CancelRegen": false,
+        "StopBleed": false,
         "ApplyToTarget": true,
         "Trigger": "DOT HitPlayer"
       },

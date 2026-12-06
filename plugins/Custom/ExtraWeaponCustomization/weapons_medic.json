@@ -7,7 +7,7 @@
       {
         "Name": "Projectile",
         "ProjectileType": "RagingBoss",
-        "Speed": 75,
+        "Speed": 100,
         "AccelScale": 1.0,
         "AccelExponent": 1,
         "AccelTime": 0.1,
@@ -45,6 +45,7 @@
         "HealthChangeRel": 0.0062,
         "CapRel": 1.0,
         "CancelRegen": false,
+        "StopBleed": true,
         "ApplyToTarget": true,
         "Trigger": "HitPlayer"
       },
