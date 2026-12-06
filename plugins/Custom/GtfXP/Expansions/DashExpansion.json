@@ -1,0 +1,18 @@
+[
+  {
+    "LevelLayoutID": 0,
+    "DebugName": "Template",
+    "DataChanges": [
+      {
+        "Level": 0,
+        "Enabled": false,
+        "Duration": 0.25,
+        "Cooldown": 2.5,
+        "Speed": 14,
+        "DisableGravity": true,
+        "AllowInAir": true,
+        "AllowOnGround": true
+      }
+    ]
+  }
+]
