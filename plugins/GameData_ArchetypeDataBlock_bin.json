@@ -1337,11 +1337,11 @@
     },
     {
       "PublicName": "Heavy Subgun (SMG)",
-      "Description": "<color=yellow>Traits: \n - Very Precise Shots, \n - Lightweight(Can Sprint)</color>",
+      "Description": "<color=yellow>Traits: \n - Solid Damage, \n - Precise Shots, \n - Lightweight(Can Sprint)</color>",
       "FireMode": 0,
       "RecoilDataID": 43,
       "DamageBoosterEffect": 51,
-      "Damage": 6.0,
+      "Damage": 8.0,
       "DamageFalloff": {
         "x": 14.0,
         "y": 28.0,
@@ -1359,7 +1359,7 @@
       "DefaultClipSize": 25,
       "DefaultReloadTime": 1.55,
       "CostOfBullet": 1.5,
-      "ShotDelay": 0.20,
+      "ShotDelay": 0.4,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
         "x": 3.0,
@@ -2996,7 +2996,7 @@
       "FireMode": 0,
       "RecoilDataID": 6,
       "DamageBoosterEffect": 58,
-      "Damage": 5.4,
+      "Damage": 5.6,
       "DamageFalloff": {
         "x": 7.0,
         "y": 14.0,
@@ -3113,7 +3113,7 @@
         "sqrMagnitude": 1636.0
       },
       "StaggerDamageMulti": 0.8,
-      "PrecisionDamageMulti": 1.6,
+      "PrecisionDamageMulti": 1.7,
       "DefaultClipSize": 1,
       "DefaultReloadTime": 2.0,
       "CostOfBullet": 9.2,
@@ -3390,7 +3390,7 @@
       "FireMode": 2,
       "RecoilDataID": 21,
       "DamageBoosterEffect": 68,
-      "Damage": 0.8,
+      "Damage": 0.7,
       "DamageFalloff": {
         "x": 9.0,
         "y": 18.0,
@@ -4621,7 +4621,7 @@
     },
     {
       "PublicName": "Reserve Full-Auto Sidearm (MP)",
-      "Description": "<color=yellow>Traits: \n - Reserve Ammo(no reload), \n - High stagger, \n - Lightweight(Can Sprint)</color>",
+      "Description": "<color=yellow>Traits: \n - Reserve Ammo(no reload), \n - Hold Trigger to Accelerate, \n - High stagger, \n - Lightweight(Can Sprint)</color>",
       "FireMode": 2,
       "RecoilDataID": 19,
       "DamageBoosterEffect": 55,
@@ -4643,7 +4643,7 @@
       "DefaultClipSize": 75,
       "DefaultReloadTime": 1.0,
       "CostOfBullet": 0.4,
-      "ShotDelay": 0.058,
+      "ShotDelay": 0.122,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
         "x": 3.0,

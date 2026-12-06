@@ -269,31 +269,17 @@
     },
     {
       "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Santonian Slugger\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":2},\"e\":{\"c\":46,\"v\":4},\"f\":{\"c\":48,\"v\":9},\"g\":{\"c\":50,\"v\":2}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Santonian HDH\"}}}",
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Santonian Slugger\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":21},\"e\":{\"c\":46,\"v\":4},\"f\":{\"c\":48,\"v\":9},\"g\":{\"c\":50,\"v\":20}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Santonian HDH\"}}}",
       "name": "HeavyDutyHammer",
       "internalEnabled": true,
       "persistentID": 57
     },
     {
       "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Bataldo Blacksmith\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":3},\"e\":{\"c\":46,\"v\":5},\"f\":{\"c\":48,\"v\":2},\"g\":{\"c\":50,\"v\":5}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Maul\"}}}",
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Bataldo Blacksmith\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":3},\"e\":{\"c\":46,\"v\":5},\"f\":{\"c\":48,\"v\":2},\"g\":{\"c\":50,\"v\":7}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Maul\"}}}",
       "name": "Maul",
       "internalEnabled": true,
       "persistentID": 26
-    },
-    {
-      "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Wox Shiv\",\"Packet\":{\"Comps\":{\"Length\":7,\"a\":{\"c\":2,\"v\":27},\"b\":{\"c\":3,\"v\":161},\"c\":{\"c\":4,\"v\":39},\"d\":{\"c\":44,\"v\":12},\"e\":{\"c\":48,\"v\":14},\"f\":{\"c\":50,\"v\":10}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Mastaba Fixed Blade\"}}}",
-      "name": "Knife",
-      "internalEnabled": true,
-      "persistentID": 53
-    },
-    {
-      "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Bataldo Hunter's Edge\",\"Packet\":{\"Comps\":{\"Length\":5,\"a\":{\"c\":2,\"v\":27},\"b\":{\"c\":3,\"v\":161},\"c\":{\"c\":4,\"v\":39},\"d\":{\"c\":48,\"v\":19}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Santonian Fixed Blade\"}}}",
-      "name": "Knife_02",
-      "internalEnabled": true,
-      "persistentID": 68
     },
     {
       "Type": 1,
@@ -304,7 +290,7 @@
     },
     {
       "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Mastaba Punisher\",\"Packet\":{\"Comps\":{\"Length\":5,\"a\":{\"c\":2,\"v\":29},\"b\":{\"c\":3,\"v\":163},\"c\":{\"c\":4,\"v\":41},\"d\":{\"c\":48,\"v\":17}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Mastaba Shortbonk\"}}}",
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Mastaba Punisher\",\"Packet\":{\"Comps\":{\"Length\":7,\"a\":{\"c\":2,\"v\":29},\"b\":{\"c\":3,\"v\":163},\"c\":{\"c\":4,\"v\":41},\"d\":{\"c\":44,\"v\":23},\"e\":{\"c\":48,\"v\":5},\"f\":{\"c\":50,\"v\":20}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Mastaba Shortbonk\"}}}",
       "name": "Bat_02",
       "internalEnabled": true,
       "persistentID": 69
@@ -322,6 +308,20 @@
       "name": "Spear_02",
       "internalEnabled": true,
       "persistentID": 70
+    },
+    {
+      "Type": 1,
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Wox Shiv\",\"Packet\":{\"Comps\":{\"Length\":7,\"a\":{\"c\":2,\"v\":27},\"b\":{\"c\":3,\"v\":161},\"c\":{\"c\":4,\"v\":39},\"d\":{\"c\":44,\"v\":12},\"e\":{\"c\":48,\"v\":14},\"f\":{\"c\":50,\"v\":10}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Mastaba Fixed Blade\"}}}",
+      "name": "Knife",
+      "internalEnabled": true,
+      "persistentID": 53
+    },
+    {
+      "Type": 1,
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Bataldo Hunter's Edge\",\"Packet\":{\"Comps\":{\"Length\":5,\"a\":{\"c\":2,\"v\":27},\"b\":{\"c\":3,\"v\":161},\"c\":{\"c\":4,\"v\":39},\"d\":{\"c\":48,\"v\":19}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Santonian Fixed Blade\"}}}",
+      "name": "Knife_02",
+      "internalEnabled": true,
+      "persistentID": 68
     },
     {
       "Type": 1,
@@ -423,24 +423,24 @@
     },
     {
       "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Mak'Tar Grabthar\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":11},\"e\":{\"c\":46,\"v\":12},\"f\":{\"c\":48,\"v\":6},\"g\":{\"c\":50,\"v\":4}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Sledgehammer\"}}}",
-      "name": "Sledgehammer",
-      "internalEnabled": true,
-      "persistentID": 9
-    },
-    {
-      "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Santonian Mallet\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":6},\"e\":{\"c\":46,\"v\":9},\"f\":{\"c\":48,\"v\":10},\"g\":{\"c\":50,\"v\":8}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Mallet\"}}}",
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Santonian Mallet\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":20},\"e\":{\"c\":46,\"v\":9},\"f\":{\"c\":48,\"v\":7},\"g\":{\"c\":50,\"v\":6}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Mallet\"}}}",
       "name": "Mallet",
       "internalEnabled": true,
       "persistentID": 27
     },
     {
       "Type": 1,
-      "GearJSON": "{\"Ver\":1,\"Name\":\"Wox Cave-In\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":5},\"e\":{\"c\":46,\"v\":3},\"f\":{\"c\":48,\"v\":5},\"g\":{\"c\":50,\"v\":2}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Gavel\"}}}",
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Wox Cave-In\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":22},\"e\":{\"c\":46,\"v\":6},\"f\":{\"c\":48,\"v\":6},\"g\":{\"c\":50,\"v\":3}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Gavel\"}}}",
       "name": "Gavel",
       "internalEnabled": true,
       "persistentID": 28
+    },
+    {
+      "Type": 1,
+      "GearJSON": "{\"Ver\":1,\"Name\":\"Mak'Tar Grabthar\",\"Packet\":{\"Comps\":{\"Length\":8,\"a\":{\"c\":2,\"v\":14},\"b\":{\"c\":3,\"v\":100},\"c\":{\"c\":4,\"v\":13},\"d\":{\"c\":44,\"v\":2},\"e\":{\"c\":46,\"v\":3},\"f\":{\"c\":48,\"v\":10},\"g\":{\"c\":50,\"v\":4}},\"MatTrans\":{\"tDecalA\":{\"scale\":0.1},\"tDecalB\":{\"scale\":0.1},\"tPattern\":{\"scale\":0.1}},\"publicName\":{\"data\":\"Sledgehammer\"}}}",
+      "name": "Sledgehammer",
+      "internalEnabled": true,
+      "persistentID": 9
     },
     {
       "Type": 3,
