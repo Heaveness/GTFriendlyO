@@ -3,13 +3,13 @@
     "Header": "Marine",
     "GroupPersistentId": 0,
     "PersistentId": 9,
-    "InfoText": "Excels at ranged combat, but lacks melee strength.\n<color=yellow>Specializes: Assault Rifles/Bullpup Rifles/Carbines</color>\n\n<color=green>Strengths: \n+50% Specialized Ranged Damage, \n+30% Projectile Armor, \nBleed Immunity, \n+20% Gun Ammo Gain</color>\n\n<color=red>Weaknesses: \n-50% Melee Armor/Damage/Attack Spd.</color>",
+    "InfoText": "Excels at ranged combat, but lacks melee strength.\n<color=yellow>Specializes: Assault Rifles/Bullpup Rifles/Carbines</color>\n\n<color=green>Strengths: \n+50% Specialized Ranged Damage, \n+30% Projectile Armor, \nBleed Immunity, \n+20% Gun Ammo Gain</color>\n\n<color=red>Weaknesses: \n-50% Melee Armor/Damage/Attack Spd/Backstab.</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Marine\n<color=green>Specialized Ranged Damage: 150%, Projectile Armor 130%, Bleed Immunity, Gun Ammo Gain 120%</color>\n<color=red>Melee Armor/Damage/Attack Spd. 50%</color>",
+        "CustomLevelStatsText": "Class: Marine\n<color=green>Specialized Ranged Damage: 150%, Projectile Armor 130%, Bleed Immunity, Gun Ammo Gain 120%</color>\n<color=red>Melee Armor/Damage/Attack Spd./Backstab 50%</color>",
         "HealthMultiplier": 1.0,
         "MeleeDamageMultiplier": 0.5,
         "WeaponDamageMultiplier": 1.0,
@@ -29,6 +29,10 @@
           {
             "CustomBuff": "AmmoGainEfficiency",
             "Value": 1.2
+          },
+          {
+            "CustomBuff": "MeleeBackstabMultiplier",
+            "Value": 0.5
           }
         ],
         "LevelUpBonus": []
@@ -39,24 +43,36 @@
     "Header": "Covert Op",
     "GroupPersistentId": 0,
     "PersistentId": 8,
-    "InfoText": "Excels at Spd. and precision, but lacks durability.\n<color=yellow>Specializes: Melee/Snipers/DMRs/Movement Spd.</color>\n\n<color=green>Strengths: \n+60% Sniper Rifle/DMR & Melee Damage, \n+20% Movement Spd., \nDouble Jump</color>\n\n<color=red>Weaknesses: \n-50% Melee & Projectile Armor, \n-30% Max Health</color>",
+    "InfoText": "Excels at Spd. and precision, but lacks durability.\n<color=yellow>Specializes: Melee/Snipers/DMRs/Movement Spd.</color>\n\n<color=green>Strengths: \n+50% Sniper/DMR & Melee Damage, \n+15% Movement Spd., \n+20% Melee/Gun Backstab, \n-40% Aggro Chance, \nDouble Jump</color>\n\n<color=red>Weaknesses: \n-50% Melee & Projectile Armor, \n-30% Max Health</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Covert Op\n<color=green>Sniper Rifle/DMR & Melee Damage 160%, Movement Spd 120%, Double Jump</color>\n<color=red>Max Health 70%, Melee & Projectile Armor 50%</color>",
+        "CustomLevelStatsText": "Class: Covert Op\n<color=green>Sniper/DMR & Melee Damage 150%, Movement Spd 115%, Melee/Gun Backstab 120%, Aggro Chance 60%, Double Jump</color>\n<color=red>Max Health 70%, Melee & Projectile Armor 50%</color>",
         "HealthMultiplier": 0.7,
         "MeleeDamageMultiplier": 1.6,
         "WeaponDamageMultiplier": 1.0,
         "CustomScaling": [
           {
             "CustomBuff": "MovementSpeedMultiplier",
-            "Value": 1.2
+            "Value": 1.15
           },
           {
             "CustomBuff": "ExplosionResistance",
             "Value": 0.8
+          },
+          {
+            "CustomBuff": "WeaponBackstabMultiplier",
+            "Value": 1.2
+          },
+          {
+            "CustomBuff": "MeleeBackstabMultiplier",
+            "Value": 1.2
+          },
+          {
+            "CustomBuff": "EnemyRandomAggroMultiplier",
+            "Value": -0.4
           }
         ],
         "LevelUpBonus": []
@@ -67,13 +83,13 @@
     "Header": "Demolitionist",
     "GroupPersistentId": 0,
     "PersistentId": 11,
-    "InfoText": "Excels at explosive ordinances, but lacks precision and hacking.\n<color=yellow>Specializes: Explosive Resistance/Tripmines/Explosive Guns & Tools</color>\n\n<color=green>Strengths: \n+30% Explosive Cannon/Rifle/Javelin/RYN0 Damage, \n+75% Tripmine Damage, \n+85% Explosive Resistance, \nRecall Mines(Reload Key While Holding Mine Deployer)</color>\n\n<color=red>Weaknesses: \n-30% Ranged Damage except Specialized Guns, \n-55% Hacking Skills, \n-75% Terminal CPU, \n-50% Sentry CPU, \n-40% Sentry Damage</color>",
+    "InfoText": "Excels at explosive ordinances, but lacks precision and hacking.\n<color=yellow>Specializes: Explosive Resistance/Tripmines/Explosive Guns & Tools</color>\n\n<color=green>Strengths: \n+30% Explosive Cannon/Rifle/Javelin/RYN0 Damage, \n+75% Tripmine Damage, \n+85% Explosive Resistance, \nRecall Mines(Reload Key While Holding Mine Deployer)</color>\n\n<color=red>Weaknesses: \n-30% Unspecialized Gun Damage, \n-55% Hacking Skills, \n-75% Terminal CPU, \n-50% Sentry CPU, \n-40% Sentry Damage</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Demolitionist\n<color=green>Explosive Cannon/Rifle/Javelin/RYN0 130%, Tripmine Damage 150%, Explosive Res. 185%, Recall Mines Ability</color>\n<color=red>Ranged Damage except Specialized Guns 70%, Hacking Skill 45%, Terminal CPU 25%, Sentry CPU 50%, Sentry Damage 60%</color>",
+        "CustomLevelStatsText": "Class: Demolitionist\n<color=green>Explosive Cannon/Rifle/Javelin/RYN0 130%, Tripmine Damage 150%, Explosive Res. 185%, Recall Mines Ability</color>\n<color=red>Unspecialized Gun Damage 70%, Hacking Skill 45%, Terminal CPU 25%, Sentry CPU 50%, Sentry Damage 60%</color>",
         "HealthMultiplier": 1.0,
         "MeleeDamageMultiplier": 1.0,
         "WeaponDamageMultiplier": 1.0,
@@ -91,13 +107,13 @@
     "Header": "Shock Trooper",
     "GroupPersistentId": 0,
     "PersistentId": 10,
-    "InfoText": "Excels at close-quarter combat, but lacks overall speed.\n<color=yellow>Specializes: Melee/Shotguns/Armor/Health</color>\n\n<color=green>Strengths: \n+20% Shotgun Damage, \n+30% Melee Attack Spd., \n+30% Max Health, \n+100% Health Regen Spd., \n+30% Melee/Projectile/Explosion Armor, \n+50% Bullet Resistance</color>\n\n<color=red>Weaknesses: \n-40% Ranged Damage except Specialized Guns, \n-25% Movement Spd., \n-20% Bioscan Spd.</color>",
+    "InfoText": "Excels at close-quarter combat, but lacks overall speed.\n<color=yellow>Specializes: Melee/Shotguns/Armor/Health</color>\n\n<color=green>Strengths: \n+20% Shotgun Damage, \n+30% Melee Attack Spd., \n+30% Max Health, \n+100% Health Regen Spd., \n+30% Melee/Projectile/Explosion Armor, \n+50% Bullet Resistance</color>\n\n<color=red>Weaknesses: \n-40% Unspecialized Gun Damage, \n+3.0 Innate Aggro, \n-25% Movement Spd., \n-20% Bioscan Spd.</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Shock Trooper\n<color=green>Shotgun 120%, Melee Attack Spd. 130%, Max Health 130%, Health Regen Spd. 200%, Melee/Projectile/Explosion Armor 130%, Bullet Resistance 150%</color>\n<color=red>Ranged Damage except Specialized Guns 60%, Movement Spd. 75%, Bioscan Spd. 70%</color>",
+        "CustomLevelStatsText": "Class: Shock Trooper\n<color=green>Shotgun 120%, Melee Attack Spd. 130%, Max Health 130%, Health Regen Spd. 200%, Melee/Projectile/Explosion Armor 130%, Bullet Resistance 150%</color>\n<color=red>Unspecialized Gun Damage 60%, Innate Aggro +3.0, Movement Spd. 75%, Bioscan Spd. 70%</color>",
         "HealthMultiplier": 1.3,
         "MeleeDamageMultiplier": 1.0,
         "WeaponDamageMultiplier": 1.0,
@@ -117,6 +133,10 @@
         {
           "CustomBuff": "MeleeAttackSpeedMultiplier",
           "Value": 1.3
+        },
+        {
+          "CustomBuff": "EnemyAggroPlus",
+          "Value": 3.0
         }
       ],
         "LevelUpBonus": [
@@ -132,13 +152,13 @@
     "Header": "Paramedic",
     "GroupPersistentId": 1,
     "PersistentId": 12,
-    "InfoText": "Excels at player revives, infection resistance, and support, but lacks offensive & defensive benefits.\n<color=yellow>Specializes: SMGs/Pistols/Player Revive</color>\n\n<color=green>Strengths: \n+100% Infection Res., \n+100% Revive Spd., \n+70% Revive Health, \n+30% Medipack Efficiency, \n-40% Health Regen Delay, \n+25% Bullet Resistance, Double Jump</color>\n\n<color=red>Weaknesses: \n-50% Ranged Damage except Specialized Guns, \n-25% Initial Gun Ammo, \n-15% Ammo Capacity</color>",
+    "InfoText": "Excels at player revives, infection resistance, and support, but lacks offensive & defensive benefits.\n<color=yellow>Specializes: SMGs/Pistols/Player Revive</color>\n\n<color=green>Strengths: \nInfection Immunity, \n+100% Revive Spd., \n+70% Revive Health, \n+30% Medipack Efficiency, \n-40% Health Regen Delay, \n+25% Bullet Resistance, \n-2.0 Innate Aggro, \n Double Jump</color>\n\n<color=red>Weaknesses: \n-50% Unspecialized Gun Damage, \n-25% Initial Gun Ammo, \n-15% Ammo Capacity</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Paramedic\n<color=green>Infection Res. 100%, Revive Spd. 200%, Revive Health 170%, Medipack Efficiency 130%, Health Regen Delay 60%, Bullet Resistance 125%</color>\n<color=red>Ranged Damage except Specialized Guns 50%, Initial Gun Ammo 75%, Ammo Capacity 85%</color>",
+        "CustomLevelStatsText": "Class: Paramedic\n<color=green>Infection Immunity, Revive Spd. 200%, Revive Health 170%, Medipack Efficiency 130%, Health Regen Delay 60%, Bullet Resistance 125%, Innate Aggro -2.0, Double Jump</color>\n<color=red>Unspecialized Gun Damage 50%, Initial Gun Ammo 75%, Ammo Capacity 85%</color>",
         "HealthMultiplier": 1.0,
         "MeleeDamageMultiplier": 1.0,
         "WeaponDamageMultiplier": 1.0,
@@ -158,6 +178,10 @@
           {
             "CustomBuff": "ExplosionResistance",
             "Value": 0.8
+          },
+          {
+            "CustomBuff": "EnemyAggroPlus",
+            "Value": -2.0
           }
         ],
         "LevelUpBonus": [
@@ -177,13 +201,13 @@
     "Header": "Quartermaster",
     "GroupPersistentId": 1,
     "PersistentId": 13,
-    "InfoText": "Excels at ammo efficiency and suppressive fire, but lacks movement spd.\n<color=yellow>Specializes: HMG/LMG/MP/Max Ammo/Higher Regen Cap</color>\n\n<color=green>Strengths: \n+20% HMG/LMG/MP Damage, \n+40% Ammo Capacity, \n+25% Initial Gun Ammo, \n+30% Supply Pack Efficiency, \n+75% Health Regen Cap</color>\n\n<color=red>Weaknesses: \n-30% Damage except Specialized Guns, \n-40% Movement Spd. \n-20% Initial Tool Ammo</color>",
+    "InfoText": "Excels at ammo efficiency and suppressive fire, but lacks movement spd.\n<color=yellow>Specializes: HMG/LMG/MP/Max Ammo/Higher Regen Cap</color>\n\n<color=green>Strengths: \n+20% HMG/LMG/MP Damage, \n+30% Gun Stagger, \n+40% Ammo Capacity, \n+20% Initial Gun Ammo, \n+30% Supply Pack Efficiency, \n+75% Health Regen Cap</color>\n\n<color=red>Weaknesses: \n-30% Unspecialized Gun Damage, \n-40% Movement Spd. \n-20% Initial Tool Ammo</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Quartermaster\n<color=green>HMG/LMG/MP Damage 120%, Ammo Capacity 140%, Initial Gun Ammo 125%, Supply Pack Efficiency 130%, Health Regen Cap 175%</color>\n<color=red>Damage except Specialized Guns 70%, Movement Spd. 60%, Initial Tool Ammo 80%</color>",
+        "CustomLevelStatsText": "Class: Quartermaster\n<color=green>HMG/LMG/MP Damage 120%, Gun Stagger 130%, Ammo Capacity 140%, Initial Gun Ammo 120%, Supply Pack Efficiency 130%, Health Regen Cap 175%</color>\n<color=red>Unspecialized Gun Damage 70%, Movement Spd. 60%, Initial Tool Ammo 80%</color>",
         "HealthMultiplier": 1.0,
         "MeleeDamageMultiplier": 1.0,
         "WeaponDamageMultiplier": 1.0,
@@ -199,12 +223,16 @@
           {
             "CustomBuff": "ExplosionResistance",
             "Value": 0.8
+          },
+          {
+            "CustomBuff": "WeaponStaggerMultiplier",
+            "Value": 1.3
           }
         ],
         "LevelUpBonus": [],
         "StartingBuffs": {
-          "AmmunitionMainMultiplier": 1.26,
-          "AmmunitionSpecialMultiplier": 1.26,
+          "AmmunitionMainMultiplier": 1.21,
+          "AmmunitionSpecialMultiplier": 1.21,
           "AmmunitionToolMultiplier": 0.8
         }   
       }
@@ -341,13 +369,13 @@
     "Header": "Abhuman",
     "GroupPersistentId": 2,
     "PersistentId": 22,
-    "InfoText": "Big strong. Not smart. Hit hard. Good friend. Follow orders. Kill h-heretics. That's me plan! Lubb me Emprah, sah!\n<color=yellow>Specializes: Lock melter, meet sleeper!</color>\n\n<color=green>Strengths: \n+200% Max Health, \n+300% Health Regen Cap, \n+100% Melee Damage, \n+50% Melee Range & Hitbox</color>\n\n<color=red>Weaknesses: \n-40% Initial Weapon Ammo, \n-70% Hacking Skill, \n-70% Terminal & Sentry CPU, \n-30% Movement Spd. & Melee Attack Spd., \n-40% Bioscan Spd. & Recharge Spd.</color>",
+    "InfoText": "Big strong. Not smart. Hit hard. Good friend. Follow orders. Kill h-heretics. That's me plan! Lubb me Emprah, sah!\n<color=yellow>Specializes: Lock melter, meet sleeper!</color>\n\n<color=green>Strengths: \n+200% Max Health, \n+300% Health Regen Cap, \n+100% Melee Damage, \n+50% Melee Range/Hitbox/Stagger</color>\n\n<color=red>Weaknesses: \n-40% Initial Weapon Ammo, \n-70% Hacking Skill, \n-70% Terminal & Sentry CPU, \n-30% Movement Spd. & Melee Attack Spd., \n+40% Aggro Chance, \n-40% Bioscan Spd. & Recharge Spd.</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Abhuman\n<color=green>Max Health 300%, Health Regen Cap 400%, Melee Damage 200%, Melee Range & Hitbox 150%</color>\n<color=red>Initial Weapon Ammo 60%, Hacking Skill 30%, Terminal & Sentry CPU 30%, Movement Spd. & Melee Attack Spd. 70%, Bioscan Spd. & Recharge Spd. 60%</color>",
+        "CustomLevelStatsText": "Class: Abhuman\n<color=green>Max Health 300%, Health Regen Cap 400%, Melee Damage 200%, Melee Range/Hitbox/Stagger 150%</color>\n<color=red>Initial Weapon Ammo 60%, Hacking Skill 30%, Terminal & Sentry CPU 30%, Movement Spd. & Melee Attack Spd. 70%, Aggro Chance 150%, Bioscan Spd. & Recharge Spd. 60%</color>",
         "HealthMultiplier": 3.0,
         "MeleeDamageMultiplier": 2.0,
         "WeaponDamageMultiplier": 1.0,
@@ -371,6 +399,14 @@
           {
             "CustomBuff": "MeleeAttackSpeedMultiplier",
             "Value": 0.7
+          },
+          {
+            "CustomBuff": "EnemyRandomAggroMultiplier",
+            "Value": 1.5
+          },
+          {
+            "CustomBuff": "MeleeStaggerMultiplier",
+            "Value": 1.5
           }
         ],
         "LevelUpBonus": [
