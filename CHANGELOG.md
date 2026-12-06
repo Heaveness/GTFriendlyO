@@ -75,7 +75,7 @@
         * Requires buildup to significantly increase fire rate
     * Added `Recoil` property
         * Decreased Recoil by `20%`
-> Dev Note: Keep consistency between the HMG/MP1 v.s. the LMG/MP2. If I calculated this correctly, when reaching max acceleration it should be faster than the original fire rate.
+> Dev Note: Keep consistency between the zHMG/MP1 v.s. the LMG/MP2. If I calculated this correctly, when reaching max acceleration it should be faster than the original fire rate.
 * Heavy SMG:
     * Improved trait description
     * Increased Direct Damage from `6.0` to `8.0`

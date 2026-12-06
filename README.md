@@ -61,16 +61,16 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 | CLASS       		| ROLE      | DIVISION  | STRENGTHS 	 											          | WEAKNESSES																      |
 |-------------------|-----------|-----------|:--------------------------------------------------------------------|:------------------------------------------------------------------------------|
 | Marine 			| Damage 	| Combat 	| Accurate; mid-to-long range; consistent damage; bleed immunity      | Low melee armor & damage                                                      |
-| Covert Op 		| Damage 	| Combat 	| Stealth melee; high damage; high movement speed                     | Low base HP; very fragile                                                     |
+| Covert Op 		| Damage 	| Combat 	| Stealth melee; high damage; high movement speed; backstab damage; low aggro chance    | Low base HP; very fragile                                                     |
 | Demolitionist 	| Damage 	| Combat 	| Crowd control AoE; big explosions; explosive resistance             | Poor tech skills (terminal, hacking, sentries)                                |
-| Shock Trooper 	| Tank 		| Combat 	| High armor; strong base HP; fast regen speed                        | Bioscans take longer to finish, slow movement speed                           |
-| Paramedic 		| Support 	| Support 	| Infection immune; high revive speed & health; fast regen delay      | No offensive benefits; low max gun ammo capacity                              |
-| Quartermaster 	| Support/Tank 		| Support 	| High ammo efficiency; strong starting ammo; high HP regen cap       | Very slow movement speed; low damage (except with MGs)                        |
+| Shock Trooper 	| Tank 		| Combat 	| High armor; strong base HP; fast regen speed                        | Bioscans take longer to finish, slow movement speed; high innate aggro                           |
+| Paramedic 		| Support 	| Support 	| Infection immunity; high revive speed & health; fast regen delay; low innate aggro      | No offensive benefits; low max gun ammo capacity                              |
+| Quartermaster 	| Support/Tank 		| Support 	| High ammo efficiency; strong starting ammo; high HP regen cap; gun stagger multiplier       | Very slow movement speed; low damage (except with MGs)                        |
 | Specialist 	    | Support 	| Support 	| Effective & efficient with all tools and items                      | Low max gun ammo capacity; no offensive benefits                              |
 | Field Technician 	| Support/Damage 	| Support 	| Stronger & faster sentries; fast terminal & hacking skills          | Low base damage (melee & ranged); low starting ammo                           |
 | Prisoner 			| Neutral 	| B-Company | No major strengths; closer to vanilla experience with a few exceptions | No major weaknesses; closer to vanilla experience with a few exceptions    |
 | HEL Diver 		| Damage 	| B-Company | Strong HEL gun damage; fast terminal & hacking;                     | High friendly fire damage; fragile; low base HP & regen cap                   |
-| Abhuman 			| Tank 		| B-Company | Very high base HP; strong melee damage; extended hitbox/range       | Poor with terminals & sentries; low starting ammo; reduced movement           |
+| Abhuman 			| Tank 		| B-Company | Very high base HP; strong melee damage; extended hitbox/range; melee stagger multiplier       | Poor with terminals & sentries; low starting ammo; reduced movement; higher aggro chance           |
 | Deprived 			| Damage 	| B-Company | High resistances; strong damage; melee armor; fast objectives       | Extremely fragile esp. against projectile, parry!; low starting ammo          |
 | Courier 			| Damage 	| B-Company | Strong damage potential with precision-based weapons, Auto Bio-Tag  | Very poor resistance to Infection/Explosion/Bullet/Bleed with lowered max ammo|
 
@@ -93,10 +93,10 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 | Shelling S49        	| Shelling Tracker Pistol			| Tags target on hit											| Hitscan			|
 | Shelling Nano       	| Shelling Foam Pistol				| Foams targets; barricade doors; Foamed increased damage taken	| Hitscan			|
 | Bataldo 3RB	 	  	| Bataldo Revolver					| Hold trigger for rapid fire; richochet on terrain             | Hitscan/Projectile|
-| Raptus Treffen 2    	| Raptus MP2						| Full-auto                          	            			| Hitscan			|
-| Raptus Steigro      	| Raptus Reserve MP1				| Reserve ammo; no reload               						| Hitscan			|
+| Raptus Treffen 2    	| Raptus MP2						| Full-auto     	            		                    	| Hitscan			|
+| Raptus Steigro      	| Raptus Reserve MP1				| Reserve ammo; no reload; fire to accelerate	         		| Hitscan			|
 | Accrat Golok DA     	| Accrat 5-B Bullpup				| Standard bullets; 5-round burst fire           				| Hitscan			|
-| Van Auken LTC5      	| Techman Hemostasis Medic Gun		| Darts can heal/damage, switch between 3 modes(Healing/Disinfect, Movement Spd/Stamina, & Damage/Stamina) | Projectile		|
+| Van Auken LTC5      	| Techman Hemostasis Medic Gun		| Darts can heal/damage, switch between 3 modes(Healing/Disinfect, Movement Spd/Stamina, & Damage/Stamina); cleanses bleed | Projectile		|
 | Accrat STB          	| Omneco Tracker PDW				| Tags target; thermal scope       								| Hitscan			|
 | Accrat ND6          	| Van Auken Heavy SMG				| Standard bullets												| Hitscan			|
 | Van Auken Cab F4    	| Accrat 3-B Carbine				| Standard bullets; 3-round burst 	                            | Hitscan			|
@@ -200,7 +200,7 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 | Shotgun Turret | Short	| Destroys Choke Points, but struggles w/open rooms	| High Close Damage, & CTRL+ALT+DEL choke points	| Placement Dependent, & Quite Ammo Hungry			|
 | Missile Turret | Long		| Large AoE, shoots at tagged ONLY, friendly fire   | High AoE Damage, great crowd control          	| Very Placement Dependent, & Low Ammo Count     	|
 | Concussive Nade Turret | Short	| Large AoE, bomblet clusters, explosive debuffs| High AoE Radius, high stagger, & debuffs     	| High Gravity Projectile, requires elevated placement, & low damage 	|
-| Healing Turret | Short	| Large AoE Heal, 360 degree detection radius, tagging rounds       | Instant Heal AoE, Heal-Over-Time, & Armor Buff    | No Damage, long deployment, & delay between shots |
+| Healing Turret | Short	| Large AoE Heal, 360 degree detection radius, tagging rounds, cleanses bleed       | Instant Heal AoE, Heal-Over-Time, & Armor Buff    | No Damage, long deployment, & delay between shots |
 | Search & Rescue| Long 	| Switch between 2 mods(Glowstick & Fog Repeller)   | Great utility tool, procs booster effects       	| No Damage, Low Ammo, takes up a tool slot        	|
 | C-Foam Snare Tool| Short	| Tripwire foam mines, C-foam payload, wide arc     | High C-Foam payload count, No friendly fire      	| No Damage, terrain & placement dependent       	|
 | Exterminatus Flamer   | Medium	| Large flames and explosive kills that apply DoTs  | Solid DoT Damage, Stagger, and crowd control     	| Low Direct Damage, & long time to kill          	|
