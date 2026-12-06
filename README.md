@@ -56,7 +56,7 @@ This is **NOT** a hardcore or hyper-realism mod setup, nor will it ever be. Inst
 * `Damage` roles are classes that specializes in dishing out damage, but they tend to be more fragile.
 * `Tank` roles are classes that specializes in taking damage while also dishing out some of their own, but they tend to be on the slower side.
 * `Support` roles are classes that specializes in helping the team, but they tend to lack either offensive or defensive capabilities.
-> Dev Note: B-Company Division is meant to be joke classes; balance or realism is not the focus. So just have fun with them.
+> Dev Note: B-Company Division is meant to be joke classes; balance(unless it breaks the game) or realism is not the focus. So just have fun with them.
 
 | CLASS       		| ROLE      | DIVISION  | STRENGTHS 	 											          | WEAKNESSES																      |
 |-------------------|-----------|-----------|:--------------------------------------------------------------------|:------------------------------------------------------------------------------|

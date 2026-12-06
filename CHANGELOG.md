@@ -38,11 +38,11 @@
     * Decreased Sniper/DMR & Melee Damage bonus from `+60%` to `+50%`
     * Decreased Movement Speed bonus from `+20%` to `+15%`
     * Added `Melee/Gun Backstab` damage bonus of `+20%`
-    * Added `Aggro Chance` bonus of `-50%`
+    * Added `Aggro Chance` bonus of `-70%`
 > Dev Note: Converted a small amount of the base damage to backstab, as well as lowering the chance of being targeted by enemies. This should encourage more unique positioning, flanking, and stealth approaches.
 *  Shock Trooper:
-    * Added `Innate Aggro` penalty of `+3.0`
-> Dev Note: I can finally let tank roles carry more aggro! It's considered a penalty because you'll be targeted more often than others. The difference between Aggro Chance and Innate Aggro is the former being a multiplier while the latter is a flat increase.
+    * Added `Innate Aggro` penalty of `+2.0`
+> Dev Note: I can finally let tank roles carry more aggro! It's considered a penalty because you'll be targeted generally more often than others. The difference between Aggro Chance and Innate Aggro is the former being a multiplier while the latter is a flat increase.
 * Paramedic:
     * Fixed formatting on selection and in-game description regarding Double Jump
     * Changed `+100% Infection Res.` to `Infection Immunity`
@@ -56,7 +56,7 @@
 > Dev Note: Added higher chance to stun a target when holding the trigger when using its intended guns. As a result, other guns receive less benefits from it.
 * Abhuman:
     * Added `Melee Stagger` bonus of `+50%`
-    * Added `Aggro Chance` penalty of `+50%`
+    * Added `Aggro Chance` penalty of `+80%`
 > Dev Note: Has a higher chance of drawing aggro because they are a "bigger" target than others. While Abhuman is a tank, I want its aggro generation to be more distinct from the Shock Trooper's.
 
 ### Weapon/Tool Tweaks:
@@ -75,7 +75,7 @@
         * Requires buildup to significantly increase fire rate
     * Added `Recoil` property
         * Decreased Recoil by `20%`
-> Dev Note: Keep consistency between the zHMG/MP1 v.s. the LMG/MP2. If I calculated this correctly, when reaching max acceleration it should be faster than the original fire rate.
+> Dev Note: Keep consistency between the HMG/MP1 v.s. the LMG/MP2. If I calculated this correctly, when reaching max acceleration it should be faster than the original fire rate.
 * Heavy SMG:
     * Improved trait description
     * Increased Direct Damage from `6.0` to `8.0`
