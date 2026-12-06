@@ -43,13 +43,13 @@
     "Header": "Covert Op",
     "GroupPersistentId": 0,
     "PersistentId": 8,
-    "InfoText": "Excels at Spd. and precision, but lacks durability.\n<color=yellow>Specializes: Melee/Snipers/DMRs/Movement Spd.</color>\n\n<color=green>Strengths: \n+50% Sniper/DMR & Melee Damage, \n+15% Movement Spd., \n+20% Melee/Gun Backstab, \n-40% Aggro Chance, \nDouble Jump</color>\n\n<color=red>Weaknesses: \n-50% Melee & Projectile Armor, \n-30% Max Health</color>",
+    "InfoText": "Excels at Spd. and precision, but lacks durability.\n<color=yellow>Specializes: Melee/Snipers/DMRs/Movement Spd.</color>\n\n<color=green>Strengths: \n+50% Sniper/DMR & Melee Damage, \n+15% Movement Spd., \n+20% Melee/Gun Backstab, \n-70% Aggro Chance, \nDouble Jump</color>\n\n<color=red>Weaknesses: \n-50% Melee & Projectile Armor, \n-30% Max Health</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Covert Op\n<color=green>Sniper/DMR & Melee Damage 150%, Movement Spd 115%, Melee/Gun Backstab 120%, Aggro Chance 60%, Double Jump</color>\n<color=red>Max Health 70%, Melee & Projectile Armor 50%</color>",
+        "CustomLevelStatsText": "Class: Covert Op\n<color=green>Sniper/DMR & Melee Damage 150%, Movement Spd 115%, Melee/Gun Backstab 120%, Aggro Chance -70%, Double Jump</color>\n<color=red>Max Health 70%, Melee & Projectile Armor 50%</color>",
         "HealthMultiplier": 0.7,
         "MeleeDamageMultiplier": 1.6,
         "WeaponDamageMultiplier": 1.0,
@@ -72,7 +72,7 @@
           },
           {
             "CustomBuff": "EnemyRandomAggroMultiplier",
-            "Value": -0.4
+            "Value": -0.7
           }
         ],
         "LevelUpBonus": []
@@ -107,13 +107,13 @@
     "Header": "Shock Trooper",
     "GroupPersistentId": 0,
     "PersistentId": 10,
-    "InfoText": "Excels at close-quarter combat, but lacks overall speed.\n<color=yellow>Specializes: Melee/Shotguns/Armor/Health</color>\n\n<color=green>Strengths: \n+20% Shotgun Damage, \n+30% Melee Attack Spd., \n+30% Max Health, \n+100% Health Regen Spd., \n+30% Melee/Projectile/Explosion Armor, \n+50% Bullet Resistance</color>\n\n<color=red>Weaknesses: \n-40% Unspecialized Gun Damage, \n+3.0 Innate Aggro, \n-25% Movement Spd., \n-20% Bioscan Spd.</color>",
+    "InfoText": "Excels at close-quarter combat, but lacks overall speed.\n<color=yellow>Specializes: Melee/Shotguns/Armor/Health</color>\n\n<color=green>Strengths: \n+20% Shotgun Damage, \n+30% Melee Attack Spd., \n+30% Max Health, \n+100% Health Regen Spd., \n+30% Melee/Projectile/Explosion Armor, \n+50% Bullet Resistance</color>\n\n<color=red>Weaknesses: \n-40% Unspecialized Gun Damage, \n+2.0 Innate Aggro, \n-25% Movement Spd., \n-20% Bioscan Spd.</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Shock Trooper\n<color=green>Shotgun 120%, Melee Attack Spd. 130%, Max Health 130%, Health Regen Spd. 200%, Melee/Projectile/Explosion Armor 130%, Bullet Resistance 150%</color>\n<color=red>Unspecialized Gun Damage 60%, Innate Aggro +3.0, Movement Spd. 75%, Bioscan Spd. 70%</color>",
+        "CustomLevelStatsText": "Class: Shock Trooper\n<color=green>Shotgun 120%, Melee Attack Spd. 130%, Max Health 130%, Health Regen Spd. 200%, Melee/Projectile/Explosion Armor 130%, Bullet Resistance 150%</color>\n<color=red>Unspecialized Gun Damage 60%, Innate Aggro +2.0, Movement Spd. 75%, Bioscan Spd. 70%</color>",
         "HealthMultiplier": 1.3,
         "MeleeDamageMultiplier": 1.0,
         "WeaponDamageMultiplier": 1.0,
@@ -136,7 +136,7 @@
         },
         {
           "CustomBuff": "EnemyAggroPlus",
-          "Value": 3.0
+          "Value": 2.0
         }
       ],
         "LevelUpBonus": [
@@ -369,13 +369,13 @@
     "Header": "Abhuman",
     "GroupPersistentId": 2,
     "PersistentId": 22,
-    "InfoText": "Big strong. Not smart. Hit hard. Good friend. Follow orders. Kill h-heretics. That's me plan! Lubb me Emprah, sah!\n<color=yellow>Specializes: Lock melter, meet sleeper!</color>\n\n<color=green>Strengths: \n+200% Max Health, \n+300% Health Regen Cap, \n+100% Melee Damage, \n+50% Melee Range/Hitbox/Stagger</color>\n\n<color=red>Weaknesses: \n-40% Initial Weapon Ammo, \n-70% Hacking Skill, \n-70% Terminal & Sentry CPU, \n-30% Movement Spd. & Melee Attack Spd., \n+40% Aggro Chance, \n-40% Bioscan Spd. & Recharge Spd.</color>",
+    "InfoText": "Big strong. Not smart. Hit hard. Good friend. Follow orders. Kill h-heretics. That's me plan! Lubb me Emprah, sah!\n<color=yellow>Specializes: Lock melter, meet sleeper!</color>\n\n<color=green>Strengths: \n+200% Max Health, \n+300% Health Regen Cap, \n+100% Melee Damage, \n+50% Melee Range/Hitbox/Stagger</color>\n\n<color=red>Weaknesses: \n-40% Initial Weapon Ammo, \n-70% Hacking Skill, \n-70% Terminal & Sentry CPU, \n-30% Movement Spd. & Melee Attack Spd., \n+80% Aggro Chance, \n-40% Bioscan Spd. & Recharge Spd.</color>",
     "Levels": [
       {
         "LevelNumber": 0,
         "TotalXpRequired": 0,
         "CustomLevelUpPopupText": null,
-        "CustomLevelStatsText": "Class: Abhuman\n<color=green>Max Health 300%, Health Regen Cap 400%, Melee Damage 200%, Melee Range/Hitbox/Stagger 150%</color>\n<color=red>Initial Weapon Ammo 60%, Hacking Skill 30%, Terminal & Sentry CPU 30%, Movement Spd. & Melee Attack Spd. 70%, Aggro Chance 150%, Bioscan Spd. & Recharge Spd. 60%</color>",
+        "CustomLevelStatsText": "Class: Abhuman\n<color=green>Max Health 300%, Health Regen Cap 400%, Melee Damage 200%, Melee Range/Hitbox/Stagger 150%</color>\n<color=red>Initial Weapon Ammo 60%, Hacking Skill 30%, Terminal & Sentry CPU 30%, Movement Spd. & Melee Attack Spd. 70%, Aggro Chance 80%, Bioscan Spd. & Recharge Spd. 60%</color>",
         "HealthMultiplier": 3.0,
         "MeleeDamageMultiplier": 2.0,
         "WeaponDamageMultiplier": 1.0,
@@ -402,7 +402,7 @@
           },
           {
             "CustomBuff": "EnemyRandomAggroMultiplier",
-            "Value": 1.5
+            "Value": 0.8
           },
           {
             "CustomBuff": "MeleeStaggerMultiplier",
